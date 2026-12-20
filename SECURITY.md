@@ -10,7 +10,7 @@
 
 Please **do not** report security vulnerabilities through public GitHub issues.
 
-Instead, email **shubhadipbhowmik0@gmail.com** with:
+Instead, email **shubhadipbhowmikdev@gmail.com** with:
 
 - A clear description of the vulnerability and potential impact.
 - Step-by-step instructions or a proof-of-concept to reproduce it.
