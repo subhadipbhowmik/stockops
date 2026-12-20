@@ -1,0 +1,16 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Dependencies & Build outputs
+/vendor/
+/node_modules/
+*.zip
+*.log
+
+# Local uploads / private storage
+/stockops-private/
