@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:       StockOps - Multi-Supplier Stock Sync for WooCommerce
+ * Plugin Name:       StockOps
  * Plugin URI:        https://github.com/subhadipbhowmik/stockops
  * Description:       Sync WooCommerce stock from multiple supplier CSV and TSV feeds, group shared warehouses, account for unconfirmed local sales, and review every proposed change before publishing.
  * Version:           1.0.0

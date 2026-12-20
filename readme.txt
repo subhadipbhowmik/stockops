@@ -1,4 +1,4 @@
-=== StockOps - Multi-Supplier Stock Sync for WooCommerce ===
+=== StockOps ===
 Contributors: shubhadipbhowmikdev
 Donate link: https://shubhadipbhowmik.in/
 Tags: woocommerce stock sync, inventory management, supplier csv import, multi supplier inventory, stock control
@@ -32,7 +32,7 @@ Unlike standard CSV importers that blindly overwrite product quantities, StockOp
 
 1. Ensure WooCommerce 8.0 or newer is installed and active.
 2. Upload the `stockops` folder to `/wp-content/plugins/stockops` or install via the WordPress Plugins screen.
-3. Activate **StockOps - Multi-Supplier Stock Sync for WooCommerce**.
+3. Activate **StockOps**.
 4. Open **WooCommerce -> StockOps** and follow the 4-step Setup Guide (or download the built-in Sample CSV to test right away).
 
 == Screenshots ==
